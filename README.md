@@ -100,7 +100,7 @@ shrenik = {
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=7F77DD)](https://linkedin.com/in/shrenik-sakala-06131b22a)
 [![Kaggle](https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=1D9E75)](https://kaggle.com/shreniksakla)
 [![Medium](https://img.shields.io/badge/Medium-0d1117?style=for-the-badge&logo=medium&logoColor=9F9F9F)](https://medium.com/@shreniksakla007)
-[![Substack](https://img.shields.io/badge/Substack-0d1117?style=for-the-badge&logo=substack&logoColor=7F77DD)](https://datamlsavvy.substack.com)
+[![Substack](https://img.shields.io/badge/Substack-0d1117?style=for-the-badge&logo=substack&logoColor=7F77DD)](https://substack.com/@shres05)
 [![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=1D9E75)](https://www.leetcode.com/shres05)
 [![Codeforces](https://img.shields.io/badge/Codeforces-0d1117?style=for-the-badge&logo=codeforces&logoColor=378ADD)](https://codeforces.com/profile/shres05)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=D85A30)](mailto:shreniksakla007@gmail.com)
