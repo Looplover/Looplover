@@ -18,11 +18,10 @@
 shrenik = {
     "role"      : "Engineering Analyst @ Millennium Management, Bangalore",
     "team"      : "Commodities Quant Research · FIC & Risk Technology",
-    "education" : "IIT Delhi — B.Tech + M.Tech, Math & Computing",
+    "education" : "IIT Delhi — B.Tech, Math & Computing",
     "interests" : ["Quant Research", "Deep Learning", "NLP", "Time Series"],
     "building"  : "Linear regression-based ML models for commodity signals",
-    "writing"   : "https://datamlsavvy.substack.com",
-    "goal"      : "FIRE by mid-30s via the QR route 🚀",
+    "writing"   : "https://substack.com/@shres05"
 }
 ```
 
@@ -88,7 +87,7 @@ shrenik = {
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
 
-*[→ Read all posts on Substack](https://datamlsavvy.substack.com)*
+*[→ Read all posts on Medium](https://medium.com/@shreniksakla007)*
 
 </div>
 
