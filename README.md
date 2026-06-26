@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:7F77DD,100:1D9E75&height=200&section=header&text=Shrenik%20Sakala&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Quant%20Analyst%20%40%20Millennium%20%7C%20ML%20Researcher&descAlignY=58&descSize=18&descColor=9F9F9F" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7F77DD&center=true&vCenter=true&width=700&lines=Building+ML+models+at+the+edge+of+finance+%26+data;IIT+Delhi+%7C+Math+%26+Computing+%7C+MTech;On+a+path+toward+Quant+Research+%F0%9F%8E%AF;Occasionally+writing+about+ML+%40+DataMLSavvy)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7F77DD&center=true&vCenter=true&width=700&lines=Building+and+Learning+about+ML+models;IIT+Delhi+%7C+Math+%26+Computing+%7C+BTech;On+a+path+toward+Quant+Research+%F0%9F%8E%AF;Occasionally+writing+about+ML+%40+DataMLSavvy)](https://git.io/typing-svg)
 
 </div>
 
